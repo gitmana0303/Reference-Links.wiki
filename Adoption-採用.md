@@ -1,0 +1,5 @@
+* [ソフトウェア開発者採用ガイド](http://chalow.net/2008-04-02-1.html)
+* [採用面接ゲリラガイド(version 3.0) - The Joel on Software Translation Project](http://local.joelonsoftware.com/mediawiki/index.php/%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E3%82%B2%E3%83%AA%E3%83%A9%E3%82%AC%E3%82%A4%E3%83%89(version_3.0))
+* [Joel on Software - ゲリラ的雇用面接のすすめ](http://japanese.joelonsoftware.com/Articles/Interviewing.html)
+* [「Joel on Software ジョエル・オン・ソフトウェア」読了しました。: うきゃうきゃひらく ](http://warning.cocolog-nifty.com/hiraku/2008/08/joel_on_softwar_6e16.html)
+* [採用面接で優秀な人をいかに見抜くか｜マッキンゼーの元採用マネジャーに聞く「人材の条件」](http://diamond.jp/articles/-/27746?page=4)
