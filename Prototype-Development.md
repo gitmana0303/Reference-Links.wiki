@@ -1,0 +1,2 @@
+* [［Gamescom］「Mass Effect 3」のクリーチャーはこのようにして作られた。前作の反省を生かして生み出された，新たな開発手法とは](http://www.4gamer.net/games/125/G012567/20110816007/)
+* [【GDC2012】『レジスタンス3』が取り入れたユーザーリサーチと開発の連携とは？ ](http://www.gamebusiness.jp/article.php?id=5696&utm_source=dlvr.it&utm_medium=twitter)
