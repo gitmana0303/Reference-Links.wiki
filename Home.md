@@ -1,1 +1,7 @@
-Welcome to the Reference-Links wiki!
+マネジメント# 
+* [マネジメント全般](https://github.com/gitmana0303/Reference-Links/wiki/Management)
+* [アジャイル開発] (https://github.com/gitmana0303/Reference-Links/wiki/Agile-Development)
+* [プロトタイプ開発] (https://github.com/gitmana0303/Reference-Links/wiki/Prototype-Development)
+* [ふりかえり] (https://github.com/gitmana0303/Reference-Links/wiki/Retrospective)
+* [ワークショップ] (https://github.com/gitmana0303/Reference-Links/wiki/Workshop)
+* [採用] (https://github.com/gitmana0303/Reference-Links/wiki/Adoption)
