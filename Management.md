@@ -14,3 +14,11 @@
 * [平成１８年度　経済産業省　サービス産業人材育成事業 ゲーム産業における開発者人材育成事業報告書](http://research.cesa.or.jp/houkoku-mokuji.html)
 * [辞めたくなる会社 | mediologic]( http://mediologic.com/weblog/%e8%be%9e%e3%82%81%e3%81%9f%e3%81%8f%e3%81%aa%e3%82%8b%e4%bc%9a%e7%a4%be/)
 * [『C:A:Pモデル』による分析の試み : タイム・コンサルタントの日誌から](http://brevis.exblog.jp/20915670/)
+* [開発をより良くしたい人が読んでおくべき10冊 | Ryuzee.com](http://www.ryuzee.com/contents/blog/4769)
+* [技術のガラパゴス化、命名規則の話](http://togetter.com/li/154491)（パイプライン整備における意識のあり方など）
+* [新社会人Webプログラマ向け、絶対に失敗しない参考書・推薦書](http://hiroki.jp/2012/03/30/3425/)
+* [「日本のゲームが持つ問題点」や「開発における日本とアメリカの明確な違い」を最前線にいる当事者がハッキリと語る - GIGAZINE](http://gigazine.net/news/20110909_foreign_game_cedec2011/)
+* [こんな会社で働きたい！ Valveの新入社員向けハンドブックが面白い : Kotaku JAPAN](http://www.kotaku.jp/2012/04/valve_hundbook.html)
+* [海外RPGとは？世界の傑作がよりどりみどり、海外RPG祭り！｜ファミ通.com](http://www.famitsu.com/sp/110224_foreign/)
+* [ブラック度はゼロ、それでもヒット作を連発するゲーム会社Valve](http://news.mynavi.jp/column/svalley/462/index.html)
+* [日本人の性質を活かした究極のブレストとは？ [濱口秀司] | ISSUES | WORKSIGHT](http://www.worksight.jp/issues/59.html)
