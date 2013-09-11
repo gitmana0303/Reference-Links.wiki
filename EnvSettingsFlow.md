@@ -3,18 +3,18 @@
 * [参考サイト](http://hain.jp/index.php/tech-j/2008/01/21/PYTHONPATH)
 
 
-(0)*.bat
+### (0)*.bat
 	Mayaを起動する前に実行するバッチ。
 	同じプロセス内で事前に環境変数の設定を行える。
 	※userSetup.pyでも同様の設定が可能。
 
 
-(1)userPrefs.melロード
+### (1)userPrefs.melロード
 	ユーザーフォルダ(C:\Users\<USER_NAME>\Documents\maya\2012-x64\<lang\>prefs)にあるファイルが実行される。
 
 
 
-(2)userSetup.py
+### (2)userSetup.py
 	環境変数「PYTHONPATH」のうち、各パス直下に存在する同名ファイルが全て実行される。
 	実行順序は変数にセットされたパスの順番通り。（getenv PYTHONPATH;)
 	
@@ -32,17 +32,17 @@
 	上記コマンドでMayaの起動が完了するまでコマンド実行を遅らせることが出来る。
 
 
-(3)Maya.env
+### (3)Maya.env
 	環境変数の設定が可能。（MELコマンドは書けない）
 	バッチ、userSetup.py、デフォルトパス、Maya.env の順で追加
 	※「PYTHONPATH」に関しては、これ以前のプロセスで設定されている場合は上書きできない。
 
 
-(4)Maya初期化完了
-	GUIはこれから作成する
+### (4)Maya初期化完了
+	GUIはこれから作成する(?)
 
 
-(5)userSetup.mel
+### (5)userSetup.mel
 	ユーザーフォルダ(C:\Users\<USER_NAME>\Documents\maya\2012-x64\<lang\>scripts)にあるファイルが実行される。	
 	
 	Maya の初期化およびセットアップ フェーズ時に実行される。
@@ -52,9 +52,9 @@
 	バッチ、userSetup.py、デフォルトパス、Maya.env、userSetup.mel の順で追加
 
 
-(6)MayaGUI構築完了
+### (6)MayaGUI構築完了
 
 
-(7)maya.utils.executeDeferred
+### (7)maya.utils.executeDeferred
 	遅延登録していたPythonコマンドが実行される。
 	実行順序は登録の逆順。つまり最後に登録したものが最初に実行される。
