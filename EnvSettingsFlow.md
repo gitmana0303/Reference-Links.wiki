@@ -1,8 +1,7 @@
------------------------------------------------
-Mayaの環境設定
-http://melpystudio.blog82.fc2.com/blog-entry-57.html
-http://hain.jp/index.php/tech-j/2008/01/21/PYTHONPATH
------------------------------------------------
+### Mayaの環境設定
+* [参考サイト](http://melpystudio.blog82.fc2.com/blog-entry-57.html)
+* [参考サイト](http://hain.jp/index.php/tech-j/2008/01/21/PYTHONPATH)
+
 
 (0)*.bat
 	Mayaを起動する前に実行するバッチ。
