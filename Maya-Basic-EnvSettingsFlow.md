@@ -1,6 +1,8 @@
 1. [Maya2012の環境設定](https://github.com/gitmana0303/Reference-Links/wiki/Maya-Basic-EnvSettingsFlow#maya2012%E3%81%AE%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)
 2. [Maya2014の環境設定](https://github.com/gitmana0303/Reference-Links/wiki/Maya-Basic-EnvSettingsFlow#maya2014%E3%81%AE%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)
 
+***
+
 ### Maya2012の環境設定
 　Maya起動からアイドリングまでの間、下記(0)～(7)の流れで環境設定が行われている。  
 　※動作テストの結果であり、公式な仕様等に基づくものではない。
@@ -58,6 +60,8 @@
 * [ヲドリテヒヅル userSetupスクリプト](http://melpystudio.blog82.fc2.com/blog-entry-57.html)
 * [PYTHONPATHの挙動を正確に把握する - ぎじゅっやさん](http://hain.jp/index.php/tech-j/2008/01/21/PYTHONPATH)
 
+***
+
 ### Maya2014の環境設定
 　Maya起動からアイドリングまでの間、Maya2012とは異なり下記の流れで環境設定が行われている。  
 　※動作テストの結果であり、公式な仕様等に基づくものではない。
@@ -70,3 +74,14 @@
 #### (5)userSetup.mel
 #### (6)MayaGUI構築完了
 #### (7)maya.utils.executeDeferred
+#### メモ
+　Maya2012では、userPrefs.melがuserSetup.pyよりも先に実行されていたので、  
+　プリファレンスの初期値を変更することが出来た。（cmds.optionVar）  
+　Maya2014では、実行順序が逆転しているので同じ対応が出来ない。  
+　結果的に変更可能なタイミングがMayaがアイドル状態になるまで待つことに。  
+
+	現時点で起動後の変更方法が不明なパラメータ
+	Preferences > Interface > Help > Help Location
+
+	現時点で初期値として適切な変更が出来ないパラメータ  
+	Preferences > Settings > Cameras > Default Cameras  
