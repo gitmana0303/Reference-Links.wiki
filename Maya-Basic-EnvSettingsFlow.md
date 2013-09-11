@@ -1,5 +1,5 @@
 1. [Maya2012の環境設定](https://github.com/gitmana0303/Reference-Links/wiki/Maya-Basic-EnvSettingsFlow#maya2012%E3%81%AE%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)
-2. [Maya2014の環境設定](https://github.com/gitmana0303/Reference-Links/wiki/_preview#maya2014%E3%81%AE%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)
+2. [Maya2014の環境設定](https://github.com/gitmana0303/Reference-Links/wiki/Maya-Basic-EnvSettingsFlow#maya2014%E3%81%AE%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)
 
 ### Maya2012の環境設定
 　Maya起動からアイドリングまでの間、下記(0)～(7)の流れで環境設定が行われている。  
