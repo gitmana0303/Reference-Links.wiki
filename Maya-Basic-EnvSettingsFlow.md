@@ -1,7 +1,6 @@
 ### Mayaの環境設定
-* [ヲドリテヒヅル userSetupスクリプト](http://melpystudio.blog82.fc2.com/blog-entry-57.html)
-* [PYTHONPATHの挙動を正確に把握する - ぎじゅっやさん](http://hain.jp/index.php/tech-j/2008/01/21/PYTHONPATH)
-
+　Maya起動からアイドリングまでの間、下記(0)～(7)の流れで環境設定が行われている。  
+　※動作テストの結果であり、公式な仕様等に基づくものではない。
 
 ### (0)*.bat
 	Mayaを起動する前に実行するバッチ。
@@ -9,7 +8,7 @@
 	※userSetup.pyでも同様の設定が可能。
 
 
-### (1)userPrefs.melロード
+### (1)userPrefs.mel
 	ユーザーフォルダ(C:\Users\<USER_NAME>\Documents\maya\2012-x64\<lang\>prefs)にあるファイルが実行される。
 
 
@@ -58,3 +57,7 @@
 ### (7)maya.utils.executeDeferred
 	遅延登録していたPythonコマンドが実行される。
 	実行順序は登録の逆順。つまり最後に登録したものが最初に実行される。
+
+### 参考サイト
+* [ヲドリテヒヅル userSetupスクリプト](http://melpystudio.blog82.fc2.com/blog-entry-57.html)
+* [PYTHONPATHの挙動を正確に把握する - ぎじゅっやさん](http://hain.jp/index.php/tech-j/2008/01/21/PYTHONPATH)
