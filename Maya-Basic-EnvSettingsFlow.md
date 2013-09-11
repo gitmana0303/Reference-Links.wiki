@@ -67,13 +67,21 @@
 　※動作テストの結果であり、公式な仕様等に基づくものではない。
 
 #### (0)*.bat
+	同じ
 #### (1)userSetup.py
+	Maya2012では(2)
 #### (2)userPrefs.mel
+	Maya2012では(1)
 #### (3)Maya.env
+	同じ
 #### (4)Maya初期化完了
+	同じ
 #### (5)userSetup.mel
+	同じ
 #### (6)MayaGUI構築完了
+	同じ
 #### (7)maya.utils.executeDeferred
+	同じ
 #### メモ
 　Maya2012では、userPrefs.melがuserSetup.pyよりも先に実行されていたので、  
 　プリファレンスの初期値を変更することが出来た。（cmds.optionVar）  
