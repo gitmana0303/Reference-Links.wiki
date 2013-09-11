@@ -1,6 +1,6 @@
 ### Mayaの環境設定
 * [ヲドリテヒヅル userSetupスクリプト](http://melpystudio.blog82.fc2.com/blog-entry-57.html)
-* [参考サイト](http://hain.jp/index.php/tech-j/2008/01/21/PYTHONPATH)
+* [PYTHONPATHの挙動を正確に把握する - ぎじゅっやさん](http://hain.jp/index.php/tech-j/2008/01/21/PYTHONPATH)
 
 
 ### (0)*.bat
