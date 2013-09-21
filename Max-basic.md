@@ -1,3 +1,6 @@
+#### サービスパック
+* [Autodesk 3ds Max 更新プログラム & Service Pack](http://www.autodesk.co.jp/adsk/servlet/index?siteID=1169823&id=13137477&linkID=14171173)
+
 #### Tutorial
 * [3dsmax関連の過去記事](http://park7.wakwak.com/~oxygen/lib/script/3ds/maxindex.html#20110720)（3dsMaxに関するさまざまな検証）
 * [マッスルプラグイン　Hercules、SkinFxのちょっとした解説](http://imazulog.blogspot.jp/2012/01/herculesskinfx.html)
@@ -12,3 +15,13 @@
 * [Crysis 2 - Gunship Rig/Animation - Matthew Lee氏によるガンシップのリギング＆アニメーション](http://3dnchu.jimdo.com/2011/07/05/crysis-2-gunship-rig-animation-matthew-lee%E6%B0%8F%E3%81%AB%E3%82%88%E3%82%8B%E3%82%AC%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97%E3%81%AE%E3%83%AA%E3%82%AE%E3%83%B3%E3%82%B0-%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/#permalink)
 * [Troll Hunter VFX - Ringlefinch from Rig to Render on Vimeo](http://vimeo.com/17613699)（ボーン、ローモデル、マッスル、フェイシャル）
 * [C2 Lab: SpringMagicの正体　推理編](http://c2-lab.blogspot.com/2012/06/springmagic.html)（Springコントローラを使ったゆれ物）
+
+##### Tool
+* [Autoweight - Automatic skinning tool for 3ds Max](http://www.scriptspot.com/3ds-max/scripts/autoweight-automatic-skinning-tool-for-3ds-max)（面を色分けして自動でウェイト？）
+* [animBoost](http://www.cganimator.com/animBoost/)（モディファイアの設定を一時的にOFFにしてるっぽい）
+* [KabooM - MassFx - 3dsMax用シンプルで高品質な無償の破壊プラグイン！](http://3dnchu.jimdo.com/2011/10/27/kaboom-massfx-3dsmax%E7%94%A8%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%A7%E9%AB%98%E5%93%81%E8%B3%AA%E3%81%AA%E7%84%A1%E5%84%9F%E3%81%AE%E7%A0%B4%E5%A3%8A%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3/)
+* [Orghie (Max 9 or higher)](http://cankiral.com/orghie/)（青い魚。尾びれなどの自動揺らしリグ）
+* [UDK Scale Tools | ScriptSpot](http://www.scriptspot.com/3ds-max/scripts/udk-scale-tools)（UEとスケールを合わせやすく）
+* [Allegorithmic releases free parquet-creation tool | CG Channel](http://www.cgchannel.com/2012/04/allegorithmic-releases-free-parquet-creation-tool/)（床のテクスチャパターン生成）
+* [NVIDIA® 3ds Maxパフォーマンスドライバ](http://www.nvidia.co.jp/object/maxtreme_workstation_jp.html)
+* [Py3dsMax](http://code.google.com/p/blur-dev/wiki/Py3dsMax)（blurが提供しているPythonを使えるプラグイン）
