@@ -22,10 +22,10 @@
 * [Maya, Mel, QT and You - Interfacing with the QT Designer](http://www.creativecrash.com/maya/tutorials/scripting/mel/c/maya-mel-qt-and-you-interfacing-with-the-qt-designer)
 * [Using QT Designer With Maya - CiViWiki](http://www.cvman.net/civiwiki/index.php?title=Using_QT_Designer_With_Maya)
 
-#### その他
+#### Other
 * [Mayaを無料でダウンロードする方法はこちら](http://tennenmozuku.com/free_maya/free_maya.html)（学生版DL手順）
 
-#### リグ
+#### Rig
 * ["Cenk" Character Reel on Vimeo](http://vimeo.com/38257543)（たるみのあるフェイシャルセットアップ）
 * [Modular Rigging in Battlefield 3 on Vimeo](http://vimeo.com/38922733)（GDC2012。[[IGDA-JPN説明](http://www.igda.jp/modules/pico/index.php?content_id=41)）
 * [11 Second Club - Resources](http://www.11secondclub.com/resources)
