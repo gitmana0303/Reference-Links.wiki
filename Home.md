@@ -4,6 +4,7 @@ Tool
 * [Maya](https://github.com/gitmana0303/Reference-Links/wiki/Maya-Basic)
 * [Windows](https://github.com/gitmana0303/Reference-Links/wiki/Windows-Basic)
 * [Office](https://github.com/gitmana0303/Reference-Links/wiki/Office)
+* [Firefox](https://github.com/gitmana0303/Reference-Links/wiki/Firefox)
 
 Management
 ------------------------------------------------
