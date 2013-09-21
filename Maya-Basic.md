@@ -48,3 +48,21 @@
 * [(Part 4) Create hip and spine rigging for your Maya character - YouTube](https://www.youtube.com/watch?v=FjaAumc2E8A)（チュートリアル。スプライン背骨。アノテーション）
 * [Stretchy Bones Tutorial By Maninder - YouTube](https://www.youtube.com/watch?v=whaCrhn_yqE)（チュートリアル。ボーン間の距離をもとにボーンをエクスプレッションでスケール詳細）
 * [「Maya Character Rigging Tutorial - Rigging」Jimmy D - YouTube](https://www.youtube.com/user/polygonSculptor)（チュートリアル。超基本をじっくり全て）
+* [poseCritter(Maya Pose Library)](http://tech-artists.org/forum/showthread.php?3333-Maya-Pose-Library-poseCritter)
+* [Guren](http://takkun.nyamuuuu.net/guren2/)（様々な機能をMayaに追加）
+* [MGtools](http://mgland.com/works/mgtools/mgtools_en.html)（アニメーション用の便利ツール。[別紹介サイト](http://www.creativecrash.com/maya/downloads/scripts-plugins/animation/c/mgtools-the-free-mel-package-for-animator)）
+* [poseLib](http://seithcg.com/wordpress/?page_id=19)（ポーズライブラリ）
+* [Maya Memo Blog: DiamantModelingToolsによるリトポロジー作業](http://maya-memo.blogzine.jp/blog/2012/04/diamantmodeling.html)（ツールの紹介と使い方）
+* [Storm V3 Rigging & Animation Pipeline for Autodesk Maya](http://www.youtube.com/watch?feature=player_embedded&v=B2fE0sVeT44)（アニメーションパイプラインツール）
+* [Rigging101](http://www.rigging101.com/freestuff.htm)（ちょっとしたMELが置いてある）
+* [Animators Tool Box: Super Useful Mel Scripts](http://blog.3danimator.in/2011/07/animators-tool-box-super-useful-mel.html)（アニメーターさん向けの18個のMelScript）
+* [dpAutoRigSystem v 2.0 - 無料DL可能なPythonベースのMaya用モジュール型オートリギングツール最新版！](http://3dnchu.jimdo.com/2011/10/12/dpautorigsystem-v-2-0-%E7%84%A1%E6%96%99dl%E5%8F%AF%E8%83%BD%E3%81%AApython%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AEmaya%E7%94%A8%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E5%9E%8B%E3%82%AA%E3%83%BC%E3%83%88%E3%83%AA%E3%82%AE%E3%83%B3%E3%82%B0%E3%83%84%E3%83%BC%E3%83%AB%E6%9C%80%E6%96%B0%E7%89%88/)（リギングツール：[公式](http://nilouco.blogspot.jp/2011/10/dpautorigsystem-v-20.html)）
+* [YS Technical Art Demo - テクニカルアーティストYacine Sefsaf氏の最新リール](http://3dnchu.jimdo.com/2011/08/23/ys-technical-art-demo-%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%83%AB%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88yacine-sefsaf%E6%B0%8F%E3%81%AE%E6%9C%80%E6%96%B0%E3%83%AA%E3%83%BC%E3%83%AB/)（オートリグシステムや、スケッチ補助ツール等々）
+* [Polycount Forum - Maya Scripts Thread](http://www.polycount.com/forum/showthread.php?t=86074)（15個ほどMELが紹介されている）
+* [www.comet-cartoons.com - Michael Comet's Homepage - Maya Downloads](http://www.comet-cartoons.com/maya.html)
+* [nnstretchy spine - Free Character Scripts / Plugins Downloads for Maya](http://www.creativecrash.com/maya/downloads/scripts-plugins/c/nnstretchy-spine)（スプラインIKを選択して実行するとストレッチの仕込みをしてくれる）
+* [borndigitalのブログ:【Maya Tips】Math Nodeとは？ - livedoor Blog（ブログ）](http://blog.livedoor.jp/borndigital/archives/1772915.html)
+* [Personal Project - Marco Giordano Character TD ](http://www.marcogiordanotd.com/personal_project.php?project=MG_rigTools)（Github：ノードエディタ？）
+* [V-Ray for Maya](http://v-ray.jp/maya_info.shtml)
+* [Phoenix FD for Maya](http://v-ray.jp/phmaya.shtml)
+* [FumeFX for Maya](http://www.afterworks.com/FumeFX/Maya.asp)
