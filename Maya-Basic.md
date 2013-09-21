@@ -66,3 +66,6 @@
 * [V-Ray for Maya](http://v-ray.jp/maya_info.shtml)
 * [Phoenix FD for Maya](http://v-ray.jp/phmaya.shtml)
 * [FumeFX for Maya](http://www.afterworks.com/FumeFX/Maya.asp)
+
+#### Bug
+* [バグバグバグ・・・きい～～～～～～～（DF TALK）](http://www.dfx.co.jp/dftalk/?p=4096)（2011と2012。RenderとFBX周りのバグ情報。FBXはMax絡み）
