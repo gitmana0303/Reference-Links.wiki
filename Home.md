@@ -9,6 +9,7 @@ Tool
 * [jQuery](https://github.com/gitmana0303/Reference-Links/wiki/jQuery)
 * [Growl](https://github.com/gitmana0303/Reference-Links/wiki/Growl)
 * [Database](https://github.com/gitmana0303/Reference-Links/wiki/Database)
+* [Git](https://github.com/gitmana0303/Reference-Links/wiki/Git)
 
 Management
 ------------------------------------------------
