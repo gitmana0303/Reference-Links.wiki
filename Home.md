@@ -1,3 +1,6 @@
+#### Max
+* [基本](https://github.com/gitmana0303/Reference-Links/wiki/Max-Basic)
+
 #### Maya
 * [基本](https://github.com/gitmana0303/Reference-Links/wiki/Maya-Basic)
 
