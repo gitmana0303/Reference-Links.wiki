@@ -1,8 +1,7 @@
-#### Max
-* [基本](https://github.com/gitmana0303/Reference-Links/wiki/Max-Basic)
-
-#### Maya
-* [基本](https://github.com/gitmana0303/Reference-Links/wiki/Maya-Basic)
+#### Tool
+* [3dsMax](https://github.com/gitmana0303/Reference-Links/wiki/Max-Basic)
+* [Maya](https://github.com/gitmana0303/Reference-Links/wiki/Maya-Basic)
+* [Windows](https://github.com/gitmana0303/Reference-Links/wiki/Windows-Basic)
 
 #### マネジメント
 * [マネジメント全般](https://github.com/gitmana0303/Reference-Links/wiki/Management)
