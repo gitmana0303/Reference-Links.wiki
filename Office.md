@@ -1,0 +1,2 @@
+* [「NetOffice」で簡単に.NETからOfficeを操作 - Microsoft Officeのリボンのカスタマイズ情報が満載 - 初心者備忘録](http://www.ka-net.org/blog/?p=2246)
+* [msofficesvn MSOffice用TortoiseSVNアドオン](http://code.google.com/p/msofficesvn/wiki/Introduction_ja)
