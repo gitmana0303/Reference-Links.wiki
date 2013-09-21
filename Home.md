@@ -6,6 +6,7 @@ Tool
 * [Office](https://github.com/gitmana0303/Reference-Links/wiki/Office)
 * [Firefox](https://github.com/gitmana0303/Reference-Links/wiki/Firefox)
 * [Redmine](https://github.com/gitmana0303/Reference-Links/wiki/Redmine)
+* [jQuery](https://github.com/gitmana0303/Reference-Links/wiki/jQuery)
 
 Management
 ------------------------------------------------
