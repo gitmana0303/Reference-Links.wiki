@@ -12,7 +12,7 @@
 * [maya たっきゅんのガ☆チンコ開発日記](http://takkun.nyamuuuu.net/blog2/archives/category/maya)
 
 #### Python
-* [EclipseでMayaPython開発環境を構築する](https://github.com/gitmana0303/Reference-Links/wiki/Maya-Basic/Eclipse-MayaPython)
+* [EclipseでMayaPython開発環境を構築する](https://github.com/gitmana0303/Reference-Links/wiki/Eclipse-MayaPython)
 
 #### Qt
 * [Qt 4.7: Qt Designer Manual](http://doc.trolltech.com/4.7/designer-manual.html)（Qt公式。サンプルやチュートリアルもある）
