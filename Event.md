@@ -14,6 +14,6 @@
 #### 各種イベント
 * [GamePM勉強会レポート](http://sites.google.com/site/gpmahome/report)
 * [Agile Japan 2012 書庫 (資料・レポート・ブログ・写真など)](http://www.manaslink.com/article/aj/aj2012/library/)
-* [デジタルコンテンツ応用セミナー参加メモ 2012.03.24)
+* [デジタルコンテンツ応用セミナー参加メモ 2012.03.24](https://github.com/gitmana0303/Reference-Links/wiki/report01)
 * [Tooゲーム制作ワークフローセミナー2012(Togetter)](http://togetter.com/li/336649)
 * [Tooゲーム制作ワークフローセミナー2012(@redglasses67)](https://skydrive.live.com/view.aspx?resid=E6DAE6AA7D7ABA50!148)
