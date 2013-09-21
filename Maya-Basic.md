@@ -24,3 +24,27 @@
 
 #### その他
 * [Mayaを無料でダウンロードする方法はこちら](http://tennenmozuku.com/free_maya/free_maya.html)（学生版DL手順）
+
+#### リグ
+* ["Cenk" Character Reel on Vimeo](http://vimeo.com/38257543)（たるみのあるフェイシャルセットアップ）
+* [Modular Rigging in Battlefield 3 on Vimeo](http://vimeo.com/38922733)（GDC2012。[[IGDA-JPN説明](http://www.igda.jp/modules/pico/index.php?content_id=41)）
+* [11 Second Club - Resources](http://www.11secondclub.com/resources)
+* [22+ of the most fun rigs for maya](http://lesterbanks.com/2010/03/22-of-the-most-fun-rigs-for-maya/)
+* [Rigging101](http://www.rigging101.com/freestuff.htm)
+* [Looney Tunes](http://poly-face.com/Article_Interview_with_Josh_Carey_-_Rigging_Supervisor)（ワイリーコヨーテなどカートゥンリグ）
+* [Maya - 'Vladiman'](http://www.image-metrics.com/community/showthread.php?21-Maya-Vladiman-%28Film-Commercial-Rig%29)（ブレンドシェイプを使ったフェイシャルリグ）
+* [AnimSchool FreeRig - Malcolm](http://animschool.com/DownloadOffer.aspx)（高機能リグ、セレクターもあるみたい）
+* [Modular Character System - Feature Demo](http://vimeo.com/13505144)（Animation and rigging system for Maya。カメレオン）
+* [Animation Buffet - Maya用のフリーリグをひたすら紹介している素晴らしいサイト！](http://3dnchu.jimdo.com/2011/09/28/animation-buffet-maya%E7%94%A8%E3%81%AE%E3%83%95%E3%83%AA%E3%83%BC%E3%83%AA%E3%82%B0%E3%82%92%E3%81%B2%E3%81%9F%E3%81%99%E3%82%89%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%84%E3%82%B5%E3%82%A4%E3%83%88/)
+* [rp_CameraRig](http://renatopolimeno.com/rp_camerarig/)（フリーカメラリグ。3dsMax用、Maya用、SI用がある。）
+* [Coke - Dr. John Pemberton](http://vimeo.com/30839503)（フェイシャルリグ）
+* [Human anatomy study and demo of Tracker System](http://vimeo.com/20228514)（マッスルリグ）
+* [Rigging and modeling demo reel - a Track - YouTube](https://www.youtube.com/watch?v=K-WylYewVwU)
+* [MAYA IK FK HAND STRETCH - YouTube](https://www.youtube.com/watch?v=KUGq48Hhj7I)（チュートリアル。ボーン間の距離をもとにボーンをエクスプレッションでスケール）
+* [catoon rigging in maya - YouTube](https://www.youtube.com/watch?v=sfaldPLzgbo)（デモ。ストレッチ＋補助骨変形。背骨IK）
+* [Mateusz Matejczyk - Rigging Reel - YouTube](https://www.youtube.com/watch?v=FoDPPjYlf_U)（デモ。ドラゴンのリグ）
+* ["Rapid Rig: Advanced" - Auto Rig for Maya - Character Scripts / Plugins for Maya ](http://www.creativecrash.com/maya/marketplace/scripts-plugins/character/c/-rapid-rig-advanced-auto-rig-for-maya--2)（有償リグ。デモ動画で作りも参考に）
+* [Spline IK torso rigging tutorial - YouTube](https://www.youtube.com/watch?v=8EZcR3Jbo-Q)（チュートリアル。基本的なスプライン背骨）
+* [(Part 4) Create hip and spine rigging for your Maya character - YouTube](https://www.youtube.com/watch?v=FjaAumc2E8A)（チュートリアル。スプライン背骨。アノテーション）
+* [Stretchy Bones Tutorial By Maninder - YouTube](https://www.youtube.com/watch?v=whaCrhn_yqE)（チュートリアル。ボーン間の距離をもとにボーンをエクスプレッションでスケール詳細）
+* [「Maya Character Rigging Tutorial - Rigging」Jimmy D - YouTube](https://www.youtube.com/user/polygonSculptor)（チュートリアル。超基本をじっくり全て）
