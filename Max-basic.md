@@ -24,4 +24,8 @@
 * [UDK Scale Tools | ScriptSpot](http://www.scriptspot.com/3ds-max/scripts/udk-scale-tools)（UEとスケールを合わせやすく）
 * [Allegorithmic releases free parquet-creation tool | CG Channel](http://www.cgchannel.com/2012/04/allegorithmic-releases-free-parquet-creation-tool/)（床のテクスチャパターン生成）
 * [NVIDIA® 3ds Maxパフォーマンスドライバ](http://www.nvidia.co.jp/object/maxtreme_workstation_jp.html)
+
+##### Python
 * [Py3dsMax](http://code.google.com/p/blur-dev/wiki/Py3dsMax)（blurが提供しているPythonを使えるプラグイン）
+* [python and 3dsmax! | You can do it! VFX](http://www.youcandoitvfx.com/?p=568)
+* [Pycharm, 3dsmax, remote debugging love! | You can do it! VFX](http://www.youcandoitvfx.com/?p=573)
