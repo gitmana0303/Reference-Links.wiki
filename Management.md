@@ -22,3 +22,5 @@
 * [海外RPGとは？世界の傑作がよりどりみどり、海外RPG祭り！｜ファミ通.com](http://www.famitsu.com/sp/110224_foreign/)
 * [ブラック度はゼロ、それでもヒット作を連発するゲーム会社Valve](http://news.mynavi.jp/column/svalley/462/index.html)
 * [日本人の性質を活かした究極のブレストとは？ [濱口秀司] | ISSUES | WORKSIGHT](http://www.worksight.jp/issues/59.html)
+* [パフォーマンスレビューはもう古い? 目標設定をするプレビュー型を目指せ | マイナビニュース](http://news.mynavi.jp/articles/2013/03/26/PerformanceReview/index.html)
+* [できるエンジニアだけで組織をつくる - ワザノバ | wazanova.jp](http://wazanova.jp/post/62215978301)
