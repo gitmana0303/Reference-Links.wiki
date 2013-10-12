@@ -4,7 +4,7 @@
 * [Slowmotion: Dog - YouTube] (http://www.youtube.com/watch?v=jdikR_mxp6I)（犬の走り）
 * [The Flesh of Physics | The Loom | Discover Magazine] (http://blogs.discovermagazine.com/loom/2009/01/26/the-flesh-of-physics/)（馬の走り）
 * [2D Animation Running Lion - Guillaume Arantes on Vimeo] (http://vimeo.com/38570539)（ライオンの走り）
-* [Rhythm & Hues Animator Breaks Down] (http://lesterbanks.com/2012/03/a-look-at-an-animation-blocking-technique-in-maya/)（R&HアニメーターのBreakdown。Openでなくloose, surprise, relaxなど。opening, snap等で弾力ある動きも対応）
+* [Rhythm & Hues Animator Breaks Down] (http://lesterbanks.com/2012/03/a-look-at-an-animation-blocking-technique-in-maya/)
 * [Reference! Reference! - 無料のアニメーションリファレンスデータベースサイト！膨大なモーション映像！] (http://3dnchu.jimdo.com/2011/09/03/reference-reference-%E7%84%A1%E6%96%99%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%82%B5%E3%82%A4%E3%83%88-%E8%86%A8%E5%A4%A7%E3%81%AA%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%98%A0%E5%83%8F/)（動物とかもある）
 * [luisb Modeling Characters Demo Reel - 動物達のフェイシャルが素敵なキャラクターデモリール！] (http://3dnchu.jimdo.com/2011/07/14/luisb-modeling-characters-demo-reel-%E5%8B%95%E7%89%A9%E9%81%94%E3%81%AE%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B7%E3%83%A3%E3%83%AB%E3%81%8C%E7%B4%A0%E6%95%B5%E3%81%AA%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%87%E3%83%A2%E3%83%AA%E3%83%BC%E3%83%AB/)
 * [do key framing: Acting 07] (http://do-key-framing.blogspot.com/2012/06/acting-07.html)（フェイシャルについて）
