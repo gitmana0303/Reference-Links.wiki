@@ -12,7 +12,7 @@
 * [Endless Reference's channel - YouTube] (http://www.youtube.com/user/endlessreference)（歩きなどの基本動作を横から撮影したリファレンス動画）
 * [ラッパーの手の動きを50種類まとめ] (http://t.co/Uec4MpQE)
 * [アニメーションスタイル | REGULAR | CGWORLD.jp] (http://cgworld.jp/regular/animationstyle/)
-* [KagiGallery - maru-chii 色気のある手の描き方](http://kagiminori.tumblr.com/post/20483700642/maru-chii]
+* [色気のある手の描き方](http://kagiminori.tumblr.com/post/20483700642/maru-chii)
 * [AnimationRyukyu: ディズニーCGアニメーション制作の12のルール] (http://animationryukyu.blogspot.com/2012/08/cg12.html)
 * [笹原"世界一"和也さんのフェイシャルCGアニメーションTips] (http://togetter.com/li/397957)
 * Shuhei Kumamoto ‏@bearshu さんの社内アニメーション講義 [(1)](https://twitter.com/bearshu/status/263643547851452416) [(2)](https://twitter.com/bearshu/status/263646400057843712) [(3)](https://twitter.com/bearshu/status/263648665929924612) [(4)](https://twitter.com/bearshu/status/263650171764744192) [(5)](https://twitter.com/bearshu/status/263650724007796736) [(6)](https://twitter.com/bearshu/status/263651824421199872)
