@@ -29,3 +29,4 @@
 * [Py3dsMax](http://code.google.com/p/blur-dev/wiki/Py3dsMax)（blurが提供しているPythonを使えるプラグイン）
 * [python and 3dsmax! | You can do it! VFX](http://www.youcandoitvfx.com/?p=568)
 * [Pycharm, 3dsmax, remote debugging love! | You can do it! VFX](http://www.youcandoitvfx.com/?p=573)
+* [Grabbing the 3dsmax viewport with python | You can do it! VFX](http://www.youcandoitvfx.com/?p=593)
