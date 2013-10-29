@@ -1,7 +1,8 @@
 * [Horse slow motion (galloping on track) - YouTube] (http://www.youtube.com/watch?v=zQDAUv6d_KY)（馬の走り）
 * [Adorable Chipmunk in Slow Motion - YouTube ] (http://www.youtube.com/watch?v=jO3dwUKULOE)（リスの動き）
 * [Cat Jumping in Slow Motion - The Slow Mo Guys - YouTube ] (http://www.youtube.com/watch?v=-xN12kR4TLc)（猫の着地）
-* [Slowmotion: Dog - YouTube] (http://www.youtube.com/watch?v=CoL8Gtvxfl0)（犬の走り）
+* [Dog Run Slow] (http://www.youtube.com/watch?v=CoL8Gtvxfl0)（犬の走りスローモーション）
+* [Dog Run Fast] (http://www.youtube.com/watch?v=k-EPxNDCaeY)（犬の走り高速）
 * [The Flesh of Physics | The Loom | Discover Magazine] (http://blogs.discovermagazine.com/loom/2009/01/26/the-flesh-of-physics/)（馬の走り）
 * [2D Animation Running Lion - Guillaume Arantes on Vimeo] (http://vimeo.com/38570539)（ライオンの走り）
 * [Rhythm & Hues Animator Breaks Down] (http://lesterbanks.com/2012/03/a-look-at-an-animation-blocking-technique-in-maya/)
