@@ -24,3 +24,4 @@
 * [日本人の性質を活かした究極のブレストとは？ [濱口秀司] | ISSUES | WORKSIGHT](http://www.worksight.jp/issues/59.html)
 * [パフォーマンスレビューはもう古い? 目標設定をするプレビュー型を目指せ | マイナビニュース](http://news.mynavi.jp/articles/2013/03/26/PerformanceReview/index.html)
 * [できるエンジニアだけで組織をつくる - ワザノバ | wazanova.jp](http://wazanova.jp/post/62215978301)
+* [ダメなデイリースタンドアップについて。 - Sooey](http://journal.sooey.com/168)
