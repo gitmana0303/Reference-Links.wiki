@@ -20,3 +20,4 @@
 
 #### モーションキャプチャー
 * [モーションキャプチャーシステム＞セガ×クレッセント](http://www.videojournal.co.jp/ja/node/677)
+* [モーションキャプチャースタジオ｜株式会社デジタル・フロンティア](http://www.dfx.co.jp/motioncapture/index.php)
