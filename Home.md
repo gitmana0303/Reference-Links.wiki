@@ -31,3 +31,4 @@ GameDev
 * [モーション](https://github.com/gitmana0303/Reference-Links/wiki/motion)
 * [表示](https://github.com/gitmana0303/Reference-Links/wiki/ui)
 * [レンダリング](https://github.com/gitmana0303/Reference-Links/wiki/rr)
+* [リギング](https://github.com/gitmana0303/Reference-Links/wiki/rig)
