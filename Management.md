@@ -25,3 +25,6 @@
 * [パフォーマンスレビューはもう古い? 目標設定をするプレビュー型を目指せ | マイナビニュース](http://news.mynavi.jp/articles/2013/03/26/PerformanceReview/index.html)
 * [できるエンジニアだけで組織をつくる - ワザノバ | wazanova.jp](http://wazanova.jp/post/62215978301)
 * [ダメなデイリースタンドアップについて。 - Sooey](http://journal.sooey.com/168)
+
+### 教育
+* [人材育成方法をディズニーから学ぶ７つのこと](http://the5seconds.com/manpower-training-1797.html)
