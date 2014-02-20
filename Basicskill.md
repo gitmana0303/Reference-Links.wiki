@@ -6,4 +6,7 @@
 * [政治力って大事だなと気がつく - studio room134](http://d.hatena.ne.jp/rk611/20090323/p1)
 * [test - エンジニアなら知っておきたい障害報告&再発防止策の考え方 - Qiita [キータ]](http://qiita.com/hirokidaichi/items/f9f4549c88aaf8b38bda)
 * [曖昧にしないことが一緒に仕事をする仲間への自分の責任だと思ってほしい - ワザノバ | wazanova](http://wazanova.jp/items/1020)
+* [オンラインゲームと社内テスト](http://www.slideshare.net/onoremiz/ss-26093241)
+
+
 
