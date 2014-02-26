@@ -8,6 +8,8 @@
 * [曖昧にしないことが一緒に仕事をする仲間への自分の責任だと思ってほしい - ワザノバ | wazanova](http://wazanova.jp/items/1020)
 * [オンラインゲームと社内テスト](http://www.slideshare.net/onoremiz/ss-26093241)
 * [優れたバグ管理を行うための10のヒント(前編) - 大人になったら肺呼吸](http://d.hatena.ne.jp/replication/20130629/1372437091)
+* [基本プレイ無料ゲームを成功させるための倫理的なゲームデザイン - Kultur](http://kultur2.blog.fc2.com/blog-entry-1881.html)
+
 
 
 
