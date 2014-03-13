@@ -28,3 +28,5 @@
 
 ### 教育
 * [人材育成方法をディズニーから学ぶ７つのこと](http://the5seconds.com/manpower-training-1797.html)
+* [人に教えるときに気をつけている10のこと - 斗比主閲子の姑日記](http://topisyu.hatenablog.com/entry/teaching)
+
