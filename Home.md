@@ -28,9 +28,10 @@ Management
 GameDev
 ------------------------------------------------
 * [基礎](https://github.com/gitmana0303/Reference-Links/wiki/BasicSkill)
-* [イベント](https://github.com/gitmana0303/Reference-Links/wiki/Event)
+* [企画](https://github.com/gitmana0303/Reference-Links/wiki/plan)
 * [デザイン](https://github.com/gitmana0303/Reference-Links/wiki/design)
 * [モーション](https://github.com/gitmana0303/Reference-Links/wiki/motion)
 * [表示](https://github.com/gitmana0303/Reference-Links/wiki/ui)
 * [レンダリング](https://github.com/gitmana0303/Reference-Links/wiki/rr)
 * [リギング](https://github.com/gitmana0303/Reference-Links/wiki/rig)
+* [イベント](https://github.com/gitmana0303/Reference-Links/wiki/Event)
