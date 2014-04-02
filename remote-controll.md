@@ -1,0 +1,25 @@
+# About
+アプリケーションのリモート操作に関する情報（Windows前提）
+
+## COM操作
+* [theiviaxx/photoshopConnection](https://github.com/theiviaxx/photoshopConnection)
+
+## Window操作
+* [pywinauto で、pythonでWindows GUI 自動化の試み - necoakの日記]
+(http://d.hatena.ne.jp/necoak/20120917/1347866653)
+
+## Socket通信
+* [Saina Blog: Javascript and Python communication by socket and eval javascript in PP]
+(http://jfli04.blogspot.jp/2012/06/javascript-and-python-communication-by.html)
+* [AREA | Embedding a Web Server in 3ds Max using .NET]
+(http://area.autodesk.com/blogs/chris/embedding-a-web-server-in-3ds-max-using-net)
+* [OPUTO blog - webbrowser setup error by 2011,2012]
+(http://www.oputo.com/html/blog/2012/06/20/webbrowser-setup-error-by-20112012/)
+* [技研 フォトショップで保存を行うと同時にMayaでテクスチャリロード]
+(http://giken.workarea.jp/cg/photoshop/photoshopscript/maya-script-python-ps-script-texreload.html)
+
+## その他
+* [Webサーバの停止を素早く発見する：Wgetとメールを使ったお手軽サーバ死活監視 (1/2) - ＠IT]
+(http://www.atmarkit.co.jp/ait/articles/1307/17/news061.html)
+* [すごくない仕事もできるJenkins - Qiita]
+(http://qiita.com/naghbIQtIqHom/items/616020a5855696aa54cf)
