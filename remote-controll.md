@@ -13,6 +13,10 @@ ZBrushなどはSocket通信で制御が出来ない？
 ## リファレンス
 ### COM操作
 * [theiviaxx/photoshopConnection](https://github.com/theiviaxx/photoshopConnection)
+* [Pete Hanshaw: Python and photoshop- code snippets]
+(http://peterhanshawart.blogspot.jp/2012/05/python-and-photoshop-code-snippets.html)
+* [Automating Photoshop With C# // Josh Wright]
+(http://www.joshwright.com/tips/automating-photoshop-with-c-)
 
 ### Window操作
 * [pywinauto で、pythonでWindows GUI 自動化の試み - necoakの日記]
