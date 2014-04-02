@@ -25,6 +25,8 @@ ZBrushなどはSocket通信で制御が出来ない？
 ### Socket通信
 * [Saina Blog: Javascript and Python communication by socket and eval javascript in PP]
 (http://jfli04.blogspot.jp/2012/06/javascript-and-python-communication-by.html)
+* [Tech Art Survival Guide: Talking to Photoshop via TCP]
+(http://techartsurvival.blogspot.jp/2014/01/talking-to-photoshop-via-tcp.html)
 * [AREA | Embedding a Web Server in 3ds Max using .NET]
 (http://area.autodesk.com/blogs/chris/embedding-a-web-server-in-3ds-max-using-net)
 * [OPUTO blog - webbrowser setup error by 2011,2012]
