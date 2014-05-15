@@ -11,10 +11,7 @@
 * [優れたバグ管理を行うための10のヒント(前編) - 大人になったら肺呼吸](http://d.hatena.ne.jp/replication/20130629/1372437091)
 * [基本プレイ無料ゲームを成功させるための倫理的なゲームデザイン - Kultur](http://kultur2.blog.fc2.com/blog-entry-1881.html)
 * [スタートアップの商品企画に必要な哲学 - sudoken Blog](http://sudoken.hatenablog.com/entry/2014/02/22/005954)
-
-
-
-
+* [ラーニング・パターン](http://learningpatterns.sfc.keio.ac.jp/index.html)
 
 
 
