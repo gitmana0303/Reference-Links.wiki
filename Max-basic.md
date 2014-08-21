@@ -31,3 +31,8 @@
 * [simple python examples for 3dsmax | You can do it! VFX](http://www.youcandoitvfx.com/?p=577)
 * [Pycharm, 3dsmax, remote debugging love! | You can do it! VFX](http://www.youcandoitvfx.com/?p=573)
 * [Grabbing the 3dsmax viewport with python | You can do it! VFX](http://www.youcandoitvfx.com/?p=593)
+
+#### Editor
+* [Sublime Text Editor Support for 3ds Max MaxScript (and Python) - YouTube](https://www.youtube.com/watch?v=1P6wvSiykTQ&feature=youtu.be)
+* [cb109 / Sublime3dsMax — Bitbucket](https://bitbucket.org/cb109/sublime3dsmax)
+* [sublimetext2 - Maxscript syntax highlights for Sublime? - Stack Overflow](http://stackoverflow.com/questions/12779515/maxscript-syntax-highlights-for-sublime)
