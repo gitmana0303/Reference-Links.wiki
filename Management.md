@@ -30,3 +30,6 @@
 * [人材育成方法をディズニーから学ぶ７つのこと](http://the5seconds.com/manpower-training-1797.html)
 * [人に教えるときに気をつけている10のこと - 斗比主閲子の姑日記](http://topisyu.hatenablog.com/entry/teaching)
 
+### 期待・目標管理
+* [「腰掛け」をやめて、自分らしく働ける居場所を自分で作ることにした話](http://next.rikunabi.com/journal/entry/20140903)
+
