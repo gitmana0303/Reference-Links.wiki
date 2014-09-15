@@ -16,6 +16,9 @@ Tool
 * [Git](https://github.com/gitmana0303/Reference-Links/wiki/Git)
 * [Bookmarklet](https://github.com/gitmana0303/Reference-Links/wiki/Bookmarklet)
 
+Dev
+------------------------------------------------
+* [Python](https://github.com/gitmana0303/Reference-Links/wiki/Python)
 Management
 ------------------------------------------------
 * [マネジメント全般](https://github.com/gitmana0303/Reference-Links/wiki/Management)
