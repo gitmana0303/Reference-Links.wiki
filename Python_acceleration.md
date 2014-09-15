@@ -30,7 +30,7 @@ Pythonコードを実行ファイル形式（*.exe）に変換してくれる。
 
 ### Cython
 CythonはPyrexの上位互換で高機能。
-Pythonの言語仕様とほとんど同じで、  
+Pythonの言語仕様とほとんど同じ。  
 そのソースコードは最適化済みC/C++コード化され、Python の拡張モジュールとしてコンパイルされるので高速。 
 * [Pythonを高速化するCythonを使ってみた](http://kesin.hatenablog.com/entry/20120306/1331043675)
 * [Cython,Pyrex,ctypesなど様々な高速化手法について](http://d.hatena.ne.jp/gumilab/20101109/1289310291)
@@ -38,9 +38,8 @@ Pythonの言語仕様とほとんど同じで、
 
 
 ### Nuitka
-コンパイラ？よくわかってないが見つけたのでメモ（後で試す）
-PythonコードをC++へ翻訳して、  
-libpythonというライブラリーを使って実行するという仕組みのインタプリタで、  
+コンパイラ？よくわかってないが見つけたのでメモ（後で試す）  
+PythonコードをC++へ翻訳して、libpythonというライブラリーを使って実行するという仕組みのインタプリタで、  
 現時点で2.6, 2.7と3.2をカバーして、CPｙthonより２５８％速い（場合がある）らしい。
 * [NuitkaというPythonインタプリターがパッケージングにも使えるらしい](http://hennohito.cocolog-nifty.com/blog/2013/04/nuitkapython-40.html)
 * [NuitkaでPythonを高速化する](
