@@ -6,3 +6,5 @@
 * [レトロスペクティブのプライムディレクティブに対する問い](http://www.infoq.com/jp/articles/retrospective-prime-directive)（みんなが最善を尽くしたことを理解し心の底から信じること）
 * [プロジェクトファシリテーション実践編 ふりかえりガイド](http://objectclub.jp/download/files/pf/RetrospectiveMeetingGuide.pdf)（PDFリンク）
 * [ふりかえりが失敗する10の要因 | Ryuzee.com](http://www.ryuzee.com/contents/blog/4960)
+* [コップに水をためよう by 仲 暁子](https://www.wantedly.com/blogs/1224)
+
