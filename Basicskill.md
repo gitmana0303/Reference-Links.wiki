@@ -12,6 +12,8 @@
 * [基本プレイ無料ゲームを成功させるための倫理的なゲームデザイン - Kultur](http://kultur2.blog.fc2.com/blog-entry-1881.html)
 * [スタートアップの商品企画に必要な哲学 - sudoken Blog](http://sudoken.hatenablog.com/entry/2014/02/22/005954)
 * [ラーニング・パターン](http://learningpatterns.sfc.keio.ac.jp/index.html)
+* [学び方のデザイン〜盲点を見つけよう」講義資料](http://nhiro.org/kuds2014/)
+
 
 
 
