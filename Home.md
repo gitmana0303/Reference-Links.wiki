@@ -3,6 +3,7 @@ Tool
 * [Pipeline](https://github.com/gitmana0303/Reference-Links/wiki/Pipeline)
 * [3dsMax](https://github.com/gitmana0303/Reference-Links/wiki/Max-Basic)
 * [Maya](https://github.com/gitmana0303/Reference-Links/wiki/Maya-Basic)
+* [Photoshop](https://github.com/gitmana0303/Reference-Links/wiki/Photoshop)
 * [CG](https://github.com/gitmana0303/Reference-Links/wiki/cg)
 * [UnrealEngine](https://github.com/gitmana0303/Reference-Links/wiki/ue)
 * [Unity](https://github.com/gitmana0303/Reference-Links/wiki/unity)
