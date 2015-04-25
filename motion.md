@@ -1,3 +1,7 @@
+###Manual
+* [アニメーションディレクターに聞くアニメーションのトレーニング](http://cgworld.jp/interview/1504-animationsemi.html)
+
+###Reference
 * [Horse slow motion (galloping on track) - YouTube] (http://www.youtube.com/watch?v=zQDAUv6d_KY)（馬の走り）
 * [Adorable Chipmunk in Slow Motion - YouTube ] (http://www.youtube.com/watch?v=jO3dwUKULOE)（リスの動き）
 * [Cat Jumping in Slow Motion - The Slow Mo Guys - YouTube ] (http://www.youtube.com/watch?v=-xN12kR4TLc)（猫の着地）
