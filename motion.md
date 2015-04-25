@@ -1,5 +1,7 @@
 ###Manual
 * [アニメーションディレクターに聞くアニメーションのトレーニング](http://cgworld.jp/interview/1504-animationsemi.html)
+* [ディズニーのCGアニメーション制作における１２のルール](http://zenryokuhp.com/poser-oboegaki/archives/2012/08/cg_1.html)
+* [THE ILLUSION OF LIEF](http://the12principles.tumblr.com/)
 
 ###Reference
 * [Horse slow motion (galloping on track) - YouTube] (http://www.youtube.com/watch?v=zQDAUv6d_KY)（馬の走り）
